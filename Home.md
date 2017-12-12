@@ -2,7 +2,7 @@ Welcome to the QServWindows wiki!
 
 # Known issues
 - system tray icon for qserv process not showing
-- stats command may give invalid results for accuracy division of 0 with 1 client connected
+- stats command may give invalid results for accuracy division of 0 
 
 We are working hard to make sure QServ works perfectly on Mac, Linux & Windows!
 
